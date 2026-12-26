@@ -4,6 +4,12 @@
  */
 public class Reto02 {
     public static void main(String[] args) {
-        // TODO: escribe tu solución aquí.
+    int mates = 9;
+    int quimica = 10;
+    double programacion = 7;
+    
+    double Nota = ((mates + quimica + programacion) / 3);
+    System.out.println(Nota);
+
     }
 }
