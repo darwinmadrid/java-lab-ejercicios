@@ -6,10 +6,10 @@ public class Reto02 {
     public static void main(String[] args) {
     int mates = 9;
     int quimica = 10;
-    double programacion = 7;
+    int programacion = 7;
     
-    double Nota = ((mates + quimica + programacion) / 3);
-    System.out.println(Nota);
+    double media = (((double)mates + quimica + programacion) / 3);
+    System.out.println(media);
 
     }
 }
