@@ -1,9 +1,37 @@
-/**
- * Clase 5 — Bloques y ámbito
- * Declara resultado fuera del if y asigna dentro de cada rama un precio diferente. Imprime resultado al final.
- */
+import java.util.Scanner;
+
 public class Reto05 {
     public static void main(String[] args) {
-        // TODO: escribe tu solución aquí.
+        Scanner sc = new Scanner(System.in);
+        int edad = sc.nextInt();
+        int entradas =sc.nextInt();
+        int sesion = sc.nextInt();
+        double resultado;
+        
+        if (edad < 0 || edad > 120 || entradas < 1 || entradas > 8 || sesion < 1 || sesion > 2) {
+            System.out.println("INVALIDO");
+        } else {
+            if (edad <= 17) {
+                resultado = entradas * 5;
+            } else if (edad >=65 ) {
+                resultado = entradas * 6;
+            } else {
+                resultado = entradas * 10;
+            }
+
+            if (sesion == 2) {
+                resultado += entradas * 2;
+            }
+
+            if (entradas >= 4) {
+                double descuento = resultado * 0.10;
+                resultado -= descuento;
+            }
+
+
+            System.out.printf("%.2f", resultado);   
+
+        }
+
     }
 }
