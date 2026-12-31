@@ -1,3 +1,4 @@
+import java.util.Locale;
 import java.util.Scanner;
 
 public class Reto05 {
@@ -6,14 +7,15 @@ public class Reto05 {
         int edad = sc.nextInt();
         int entradas =sc.nextInt();
         int sesion = sc.nextInt();
-        double resultado;
+        
         
         if (edad < 0 || edad > 120 || entradas < 1 || entradas > 8 || sesion < 1 || sesion > 2) {
             System.out.println("INVALIDO");
         } else {
+            double resultado;
             if (edad <= 17) {
                 resultado = entradas * 5;
-            } else if (edad >=65 ) {
+            } else if (edad >=65) {
                 resultado = entradas * 6;
             } else {
                 resultado = entradas * 10;
@@ -29,8 +31,7 @@ public class Reto05 {
             }
 
 
-            System.out.printf("%.2f", resultado);   
-
+            System.out.printf(Locale.forLanguageTag("es-ES"),"%.2f%n", resultado);
         }
 
     }
